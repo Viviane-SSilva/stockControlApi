@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StockControlApi.Tests/StockControlApi.Tests.csproj" />
+  <Project Path="StockControlApi/StockControlApi.csproj" />
+</Solution>
